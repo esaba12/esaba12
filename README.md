@@ -41,7 +41,7 @@ work I like.
 ## Currently
 
 - **[Warp Pi](https://github.com/esaba12/warp-pi-desktop)**: an experimental fork of the
-  open-source Warp terminal (Rust) with a native pane where coding agents run as separate
+  open-source Warp terminal with a native pane where coding agents run as separate
   conversations. Two agents can stream, ask for write approval, and cancel independently.
   A one-click handoff moves a conversation to a fresh session from any state, even
   mid-stream or waiting on an approval. On a long test it cut the context sent to the
