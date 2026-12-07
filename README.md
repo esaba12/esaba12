@@ -56,11 +56,11 @@ work I like.
 
 ## Projects
 
-**[SpeakEasy](https://github.com/esaba12/conversaton-practice)** · [live](https://speakeasyapp.tech) · MHacks 2026, 2 prizes
+**[SpeakEasy](https://github.com/esaba12/conversaton-practice)** · [live](https://speakeasyapp.tech)
 FaceTime-style rehearsal for a conversation you've been putting off: describe the
 situation, edit the fictional counterpart, then talk it through on a live video call that
-reacts, pushes back, and can be interrupted. Built solo in a weekend and won Best Project
-Built with ElevenLabs and the .Tech domain prize. Next.js, Tavus over Daily, ElevenLabs,
+reacts, pushes back, and can be interrupted. Built solo in a weekend at MHacks 2026.
+Next.js, Tavus over Daily, ElevenLabs,
 Supabase. Private notes never reach the model, and CI checks that no secrets land in the
 client bundle. About 795 unit tests plus Playwright.
 
