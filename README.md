@@ -13,6 +13,8 @@ work I like.
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
@@ -37,13 +39,44 @@ work I like.
 ![TeamCity](https://img.shields.io/badge/TeamCity-000000?style=for-the-badge&logo=teamcity&logoColor=white)
 ![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
 
+## Currently
+
+- **[Warp Pi](https://github.com/esaba12/warp-pi-desktop)**: an experimental fork of the
+  open-source Warp terminal (Rust) with a native pane where coding agents run as separate
+  conversations. Two agents can stream, ask for write approval, and cancel independently.
+  A one-click handoff moves a conversation to a fresh session from any state, even
+  mid-stream or waiting on an approval. On a long test it cut the context sent to the
+  model from 63 KB to 3.7 KB, and an interrupted write is recorded as an unknown outcome
+  instead of a guess.
+- **[Subreddit Issue Profiles](https://github.com/esaba12/Subreddit-profiles)**: research
+  design for measuring how each subreddit leans, issue by issue, with honest error bars.
+  LLM labels are distilled into a small model, then corrected with human labels using
+  prediction-powered inference. Spec and research plan so far; there is no lookup of
+  individual users.
+
 ## Projects
+
+**[SpeakEasy](https://github.com/esaba12/conversaton-practice)** · [live](https://speakeasyapp.tech) · MHacks 2026, 2 prizes
+FaceTime-style rehearsal for a conversation you've been putting off: describe the
+situation, edit the fictional counterpart, then talk it through on a live video call that
+reacts, pushes back, and can be interrupted. Built solo in a weekend and won Best Project
+Built with ElevenLabs and the .Tech domain prize. Next.js, Tavus over Daily, ElevenLabs,
+Supabase. Private notes never reach the model, and CI checks that no secrets land in the
+client bundle. About 795 unit tests plus Playwright.
 
 **[Recruiting OS](https://github.com/esaba12/recruiting-tool)** · [live](https://recruiting-os-phi.vercel.app)
 A recruiting CRM, application tracker, and job-board aggregator for a student job search.
 Multi-tenant with bring-your-own-key AI, so your data stays in your own account and you're
-never billed for anyone else's usage. React + Supabase, with Gmail and Notion pipelines
-that turn email and call notes into structured records.
+never billed for anyone else's usage. A read-only Gmail scan keeps contacts and
+applications current and drafts replies with real open times from your calendar. It also
+has interview prep with LeetCode sync and a spaced-repetition re-solve queue. React +
+Supabase.
+
+**[Lecture Lock](https://github.com/esaba12/lecture-lock)** · [download](https://github.com/esaba12/lecture-lock/releases/latest)
+A macOS app that locks your computer to the lecture you're watching until you're done.
+Other apps bounce you back, the browser is pinned to the lecture tab, and the lock comes
+back after a Force Quit. It unlocks on a timer, at the end of the video, at a finished
+SQLBolt course, or after a new Accepted LeetCode submission. Swift + AppleScript.
 
 **[OpenRestore](https://github.com/esaba12/openrestore)**
 A bedside sunrise alarm and sound machine built from a smart bulb and a speaker you
@@ -56,7 +89,7 @@ Turns any song into a playable multi-octave sampler kit: hand it an audio file a
 an SFZ + DecentSampler preset that loads in any sampler. Drums, bass, guitar, piano, and
 synth all work end to end. Built for a Roland MC-101, generalized to any DAW.
 
-**[Course Signal](https://github.com/esaba12/course-signal)** · [live](https://uiuc-course-demand-tool.vercel.app)
+**[Course Signal](https://github.com/esaba12/course-signal)** · [live](https://course-signal-demo.vercel.app)
 An advisor-facing planning tool that reads course history to make the next scheduling
 conversation clearer. Institution-neutral by design; UIUC is the demo adapter. Built for
 OpenAI build week, and deliberately scoped as a *signal*, not a capacity forecast.
@@ -96,4 +129,4 @@ Alias Intelligence, and stays private there.
 
 ## Links
 
-[Portfolio](https://ethansaba.com) · [Recruiting OS](https://recruiting-os-phi.vercel.app) · [Course Signal](https://uiuc-course-demand-tool.vercel.app) · [kitCreator](https://kitcreator-app.vercel.app/) · [Shishi](https://shishi-app.vercel.app/)
+[Portfolio](https://ethansaba.com) · [SpeakEasy](https://speakeasyapp.tech) · [Recruiting OS](https://recruiting-os-phi.vercel.app) · [Course Signal](https://course-signal-demo.vercel.app) · [kitCreator](https://kitcreator-app.vercel.app/) · [Shishi](https://shishi-app.vercel.app/)
